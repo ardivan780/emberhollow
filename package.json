@@ -1,0 +1,1 @@
+{"description":"EMBERHOLLOW — the hedge maze that rearranges itself: 12 nights, 4 maze types, 4 hunting wisps, 8 lantern relics, 3 modes + daily seed.","license":"MIT","name":"emberhollow","private":true,"scripts":{"hand-in":"mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
